@@ -1,24 +1,17 @@
 Digital Store Bot
 
-Manage digital inventory and sales seamlessly inside Telegram.
+Automate digital product sales and inventory management directly inside Telegram.
 
 Features
-- Manage digital inventory easily with instant updates
-- Automated buyer checkout flow for seamless digital delivery
-- Track customer orders and sales statistics in real time
+- Manage complete product inventory and pricing
+- Enable automated buying flow for customers
+- Process customer orders directly and track sales history
 
 Local Setup
-1. Clone repository and navigate to folder
-2. Create virtual environment: python -m venv venv
-3. Activate virtual environment: source venv/bin/activate
-4. Install dependencies: pip install -r requirements.txt
-5. Copy .env.example to .env and insert your BOT_TOKEN
-6. Run bot: python main.py
+1. Clone the repository.
+2. Install dependencies with pip install -r requirements.txt
+3. Copy .env.example to .env and fill in your BOT_TOKEN.
+4. Run python main.py
 
-Cloud Deployment Guide for Render or Koyeb
-1. Create a new Web Service or Background Worker on Render or Koyeb
-2. Connect your GitHub repository
-3. Set Build Command: pip install -r requirements.txt
-4. Set Start Command: python main.py
-5. Add environment variable BOT_TOKEN with your Telegram bot token
-6. Deploy and monitor logs
+Cloud Deployment
+Deploy easily on Render or Koyeb using a Web Service or Background Worker running python main.py with the BOT_TOKEN environment variable set.
