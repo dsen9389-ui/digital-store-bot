@@ -26,7 +26,7 @@ async def handle_start(message: Message):
         keyboard=[[KeyboardButton(text="Status"), KeyboardButton(text="Help")]],
         resize_keyboard=True
     )
-    await message.answer(f"Welcome to Digital Store Bot!\nAutomate digital product sales and inventory management directly inside Telegram", reply_markup=kb)
+    await message.answer(f"Welcome to Digital Store Bot!\nAutomated inventory shop and instant delivery for digital goods", reply_markup=kb)
 
 @router.message(Command("help"))
 @router.message(F.text == "Help")
